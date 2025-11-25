@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-28T14:09:13 BDT" name="Default suite" finished-at="2025-10-28T14:09:26 BDT" duration-ms="13374">
+    <groups>
+    </groups>
+    <test started-at="2025-10-28T14:09:13 BDT" name="Default test" finished-at="2025-10-28T14:09:26 BDT" duration-ms="13374">
+      <class name="TutorialsNinja.register.TC_RF_001">
+        <test-method signature="verifyRegisterValidation()[pri:0, instance:TutorialsNinja.register.TC_RF_001@49e53c76]" started-at="2025-10-28T14:09:13 BDT" name="verifyRegisterValidation" finished-at="2025-10-28T14:09:26 BDT" duration-ms="13319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegisterValidation -->
+      </class> <!-- TutorialsNinja.register.TC_RF_001 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
